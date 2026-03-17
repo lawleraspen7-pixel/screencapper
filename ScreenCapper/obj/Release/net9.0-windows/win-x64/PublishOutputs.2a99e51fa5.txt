@@ -1,0 +1,5 @@
+C:\Users\lawle\OneDrive\Desktop\screencapper\ScreenCapper\dist\mouse-hotkey\ScreenCapper.exe
+C:\Users\lawle\OneDrive\Desktop\screencapper\ScreenCapper\dist\mouse-hotkey\ScreenCapper.dll
+C:\Users\lawle\OneDrive\Desktop\screencapper\ScreenCapper\dist\mouse-hotkey\ScreenCapper.deps.json
+C:\Users\lawle\OneDrive\Desktop\screencapper\ScreenCapper\dist\mouse-hotkey\ScreenCapper.runtimeconfig.json
+C:\Users\lawle\OneDrive\Desktop\screencapper\ScreenCapper\dist\mouse-hotkey\ScreenCapper.pdb

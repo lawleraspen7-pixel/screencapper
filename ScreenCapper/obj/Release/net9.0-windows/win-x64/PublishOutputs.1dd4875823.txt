@@ -1,0 +1,5 @@
+C:\Users\lawle\OneDrive\Desktop\screencapper\ScreenCapper\dist\minimal-refresh-v3\ScreenCapper.exe
+C:\Users\lawle\OneDrive\Desktop\screencapper\ScreenCapper\dist\minimal-refresh-v3\ScreenCapper.dll
+C:\Users\lawle\OneDrive\Desktop\screencapper\ScreenCapper\dist\minimal-refresh-v3\ScreenCapper.deps.json
+C:\Users\lawle\OneDrive\Desktop\screencapper\ScreenCapper\dist\minimal-refresh-v3\ScreenCapper.runtimeconfig.json
+C:\Users\lawle\OneDrive\Desktop\screencapper\ScreenCapper\dist\minimal-refresh-v3\ScreenCapper.pdb

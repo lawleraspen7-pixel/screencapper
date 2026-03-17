@@ -1,0 +1,6 @@
+C:\Users\lawle\OneDrive\Desktop\screencapper\ScreenCapper\dist\safety-theme-v1\ScreenCapper.exe
+C:\Users\lawle\OneDrive\Desktop\screencapper\ScreenCapper\dist\safety-theme-v1\Assets\ScreenCapperIcon.png
+C:\Users\lawle\OneDrive\Desktop\screencapper\ScreenCapper\dist\safety-theme-v1\ScreenCapper.dll
+C:\Users\lawle\OneDrive\Desktop\screencapper\ScreenCapper\dist\safety-theme-v1\ScreenCapper.deps.json
+C:\Users\lawle\OneDrive\Desktop\screencapper\ScreenCapper\dist\safety-theme-v1\ScreenCapper.runtimeconfig.json
+C:\Users\lawle\OneDrive\Desktop\screencapper\ScreenCapper\dist\safety-theme-v1\ScreenCapper.pdb

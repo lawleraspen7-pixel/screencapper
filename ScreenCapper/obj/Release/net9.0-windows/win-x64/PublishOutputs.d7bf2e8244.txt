@@ -1,0 +1,6 @@
+C:\Users\lawle\OneDrive\Desktop\screencapper\ScreenCapper\dist\titlebar-pass-v3\ScreenCapper.exe
+C:\Users\lawle\OneDrive\Desktop\screencapper\ScreenCapper\dist\titlebar-pass-v3\Assets\ScreenCapperIcon.png
+C:\Users\lawle\OneDrive\Desktop\screencapper\ScreenCapper\dist\titlebar-pass-v3\ScreenCapper.dll
+C:\Users\lawle\OneDrive\Desktop\screencapper\ScreenCapper\dist\titlebar-pass-v3\ScreenCapper.deps.json
+C:\Users\lawle\OneDrive\Desktop\screencapper\ScreenCapper\dist\titlebar-pass-v3\ScreenCapper.runtimeconfig.json
+C:\Users\lawle\OneDrive\Desktop\screencapper\ScreenCapper\dist\titlebar-pass-v3\ScreenCapper.pdb

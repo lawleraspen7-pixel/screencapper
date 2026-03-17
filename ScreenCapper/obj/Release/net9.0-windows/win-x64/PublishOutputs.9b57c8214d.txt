@@ -1,0 +1,6 @@
+C:\Users\lawle\OneDrive\Desktop\screencapper\ScreenCapper\dist\inline-hotkey-pass-v9\ScreenCapper.exe
+C:\Users\lawle\OneDrive\Desktop\screencapper\ScreenCapper\dist\inline-hotkey-pass-v9\Assets\ScreenCapperIcon.png
+C:\Users\lawle\OneDrive\Desktop\screencapper\ScreenCapper\dist\inline-hotkey-pass-v9\ScreenCapper.dll
+C:\Users\lawle\OneDrive\Desktop\screencapper\ScreenCapper\dist\inline-hotkey-pass-v9\ScreenCapper.deps.json
+C:\Users\lawle\OneDrive\Desktop\screencapper\ScreenCapper\dist\inline-hotkey-pass-v9\ScreenCapper.runtimeconfig.json
+C:\Users\lawle\OneDrive\Desktop\screencapper\ScreenCapper\dist\inline-hotkey-pass-v9\ScreenCapper.pdb

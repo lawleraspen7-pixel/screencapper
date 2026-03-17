@@ -1,0 +1,5 @@
+C:\Users\lawle\OneDrive\Desktop\screencapper\ScreenCapper\bin\Release\net9.0-windows\win-x64\publish\ScreenCapper.exe
+C:\Users\lawle\OneDrive\Desktop\screencapper\ScreenCapper\bin\Release\net9.0-windows\win-x64\publish\ScreenCapper.dll
+C:\Users\lawle\OneDrive\Desktop\screencapper\ScreenCapper\bin\Release\net9.0-windows\win-x64\publish\ScreenCapper.deps.json
+C:\Users\lawle\OneDrive\Desktop\screencapper\ScreenCapper\bin\Release\net9.0-windows\win-x64\publish\ScreenCapper.runtimeconfig.json
+C:\Users\lawle\OneDrive\Desktop\screencapper\ScreenCapper\bin\Release\net9.0-windows\win-x64\publish\ScreenCapper.pdb

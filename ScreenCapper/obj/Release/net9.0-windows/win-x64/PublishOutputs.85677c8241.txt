@@ -1,0 +1,6 @@
+C:\Users\lawle\OneDrive\Desktop\screencapper\ScreenCapper\dist\compact-pass-v6\ScreenCapper.exe
+C:\Users\lawle\OneDrive\Desktop\screencapper\ScreenCapper\dist\compact-pass-v6\Assets\ScreenCapperIcon.png
+C:\Users\lawle\OneDrive\Desktop\screencapper\ScreenCapper\dist\compact-pass-v6\ScreenCapper.dll
+C:\Users\lawle\OneDrive\Desktop\screencapper\ScreenCapper\dist\compact-pass-v6\ScreenCapper.deps.json
+C:\Users\lawle\OneDrive\Desktop\screencapper\ScreenCapper\dist\compact-pass-v6\ScreenCapper.runtimeconfig.json
+C:\Users\lawle\OneDrive\Desktop\screencapper\ScreenCapper\dist\compact-pass-v6\ScreenCapper.pdb

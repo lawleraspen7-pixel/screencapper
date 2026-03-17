@@ -1,0 +1,29 @@
+using System.Threading;
+
+namespace ScreenCapper;
+
+public partial class App : System.Windows.Application
+{
+    private Mutex? _singleInstanceMutex;
+
+    protected override void OnStartup(System.Windows.StartupEventArgs e)
+    {
+        const string mutexName = "LawleLabs.ScreenCapper.Singleton";
+        _singleInstanceMutex = new Mutex(true, mutexName, out var createdNew);
+
+        if (!createdNew)
+        {
+            Shutdown();
+            return;
+        }
+
+        base.OnStartup(e);
+    }
+
+    protected override void OnExit(System.Windows.ExitEventArgs e)
+    {
+        _singleInstanceMutex?.ReleaseMutex();
+        _singleInstanceMutex?.Dispose();
+        base.OnExit(e);
+    }
+}
